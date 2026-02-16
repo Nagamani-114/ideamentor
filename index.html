@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>IdeaMentor — From Idea to Impact</title>
+    <meta name="description"
+        content="Student innovation guidance platform. Submit your idea, get daily mentorship, build step by step." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ══════════ LANDING ══════════ -->
+    <div id="view-landing" class="view">
+        <header class="landing-nav">
+            <div class="landing-nav-inner">
+                <a href="#" class="logo" id="logo-landing">
+                    <svg class="logo-icon" viewBox="0 0 28 28" fill="none">
+                        <path d="M14 3L4 9v10l10 6 10-6V9L14 3z" stroke="currentColor" stroke-width="2" />
+                        <path d="M14 3v12l10-6" stroke="currentColor" stroke-width="2" opacity=".35" />
+                    </svg>
+                    <span class="logo-name">IdeaMentor</span>
+                </a>
+                <div class="landing-nav-actions">
+                    <button class="btn btn-ghost" id="nav-login">Login</button>
+                    <button class="btn btn-primary" id="nav-signup">Get Started</button>
+                </div>
+            </div>
+        </header>
+        <section class="hero">
+            <div class="hero-inner">
+                <div class="hero-badge">🚀 For Students, By Students</div>
+                <h1 class="hero-title">Turn Your Ideas into<br /><span class="hero-highlight">Real Projects</span></h1>
+                <p class="hero-sub">Submit your idea and get step-by-step guidance like a personal mentor.<br />From
+                    problem understanding to hackathon-ready prototype — we guide you daily.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg" id="hero-start">Get Started — Free</button>
+                    <button class="btn btn-outline btn-lg" id="hero-login">Login</button>
+                </div>
+                <div class="hero-features">
+                    <div class="hf"><svg viewBox="0 0 18 18" fill="none">
+                            <path d="M4 9l4 4 6-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>Daily guidance</div>
+                    <div class="hf"><svg viewBox="0 0 18 18" fill="none">
+                            <path d="M4 9l4 4 6-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>Tech roadmaps</div>
+                    <div class="hf"><svg viewBox="0 0 18 18" fill="none">
+                            <path d="M4 9l4 4 6-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>Hackathon ready</div>
+                </div>
+            </div>
+        </section>
+        <section class="how-section">
+            <div class="how-inner">
+                <h2 class="sec-title">How IdeaMentor Works</h2>
+                <p class="sec-sub">Four simple steps from raw idea to completed project.</p>
+                <div class="how-grid">
+                    <div class="how-card hc1">
+                        <div class="how-num">1</div>
+                        <h3>Submit Your Idea</h3>
+                        <p>Describe the problem and pick your domain.</p>
+                    </div>
+                    <div class="how-card hc2">
+                        <div class="how-num">2</div>
+                        <h3>Get a Learning Path</h3>
+                        <p>Receive a day-by-day roadmap tailored to your skill level.</p>
+                    </div>
+                    <div class="how-card hc3">
+                        <div class="how-num">3</div>
+                        <h3>Build Step by Step</h3>
+                        <p>Follow daily tasks, check them off, watch your progress grow.</p>
+                    </div>
+                    <div class="how-card hc4">
+                        <div class="how-num">4</div>
+                        <h3>Present & Win</h3>
+                        <p>Submit your project and get matched to hackathons.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="landing-footer">
+            <p>&copy; 2026 IdeaMentor — Built for student innovators.</p>
+        </footer>
+    </div>
+
+    <!-- ══════════ LOGIN ══════════ -->
+    <div id="view-login" class="view hidden">
+        <div class="auth-wrap">
+            <div class="auth-card">
+                <a href="#" class="logo auth-logo" id="logo-login"><svg class="logo-icon" viewBox="0 0 28 28"
+                        fill="none">
+                        <path d="M14 3L4 9v10l10 6 10-6V9L14 3z" stroke="currentColor" stroke-width="2" />
+                        <path d="M14 3v12l10-6" stroke="currentColor" stroke-width="2" opacity=".35" />
+                    </svg><span class="logo-name">IdeaMentor</span></a>
+                <h2>Welcome back 👋</h2>
+                <p class="auth-sub">Log in to continue your innovation journey.</p>
+                <form id="login-form" class="auth-form" autocomplete="off">
+                    <div class="fg"><label for="login-email">Email</label><input type="email" id="login-email"
+                            placeholder="you@example.com" required /></div>
+                    <div class="fg"><label for="login-pass">Password</label><input type="password" id="login-pass"
+                            placeholder="Your password" required /></div>
+                    <div id="login-err" class="auth-err hidden"></div>
+                    <button type="submit" class="btn btn-primary btn-full">Login</button>
+                </form>
+                <p class="auth-switch">Don't have an account? <a href="#" id="goto-signup">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════ SIGNUP ══════════ -->
+    <div id="view-signup" class="view hidden">
+        <div class="auth-wrap">
+            <div class="auth-card">
+                <a href="#" class="logo auth-logo" id="logo-signup"><svg class="logo-icon" viewBox="0 0 28 28"
+                        fill="none">
+                        <path d="M14 3L4 9v10l10 6 10-6V9L14 3z" stroke="currentColor" stroke-width="2" />
+                        <path d="M14 3v12l10-6" stroke="currentColor" stroke-width="2" opacity=".35" />
+                    </svg><span class="logo-name">IdeaMentor</span></a>
+                <h2>Join IdeaMentor ✨</h2>
+                <p class="auth-sub">Start your innovation journey — it's free forever.</p>
+                <form id="signup-form" class="auth-form" autocomplete="off">
+                    <div class="fg"><label for="signup-name">Full Name</label><input type="text" id="signup-name"
+                            placeholder="Your name" required /></div>
+                    <div class="fg"><label for="signup-email">Email</label><input type="email" id="signup-email"
+                            placeholder="you@example.com" required /></div>
+                    <div class="fg"><label for="signup-pass">Password</label><input type="password" id="signup-pass"
+                            placeholder="Min 6 characters" required minlength="6" /></div>
+                    <div id="signup-err" class="auth-err hidden"></div>
+                    <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+                </form>
+                <p class="auth-switch">Already have an account? <a href="#" id="goto-login">Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════ APP SHELL (dashboard/hackathons/progress/profile/detail/submit) ══════════ -->
+    <div id="app-shell" class="app-shell hidden">
+
+        <!-- Sidebar nav -->
+        <nav class="sidebar" id="sidebar">
+            <a href="#" class="logo sidebar-logo" id="logo-app">
+                <svg class="logo-icon" viewBox="0 0 28 28" fill="none">
+                    <path d="M14 3L4 9v10l10 6 10-6V9L14 3z" stroke="currentColor" stroke-width="2" />
+                    <path d="M14 3v12l10-6" stroke="currentColor" stroke-width="2" opacity=".35" />
+                </svg>
+                <span class="logo-name">IdeaMentor</span>
+            </a>
+            <div class="nav-links">
+                <button class="nav-item active" data-page="dashboard"><svg viewBox="0 0 20 20" fill="none">
+                        <rect x="3" y="3" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5" />
+                        <rect x="11" y="3" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5" />
+                        <rect x="3" y="11" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5" />
+                        <rect x="11" y="11" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5" />
+                    </svg>Dashboard</button>
+                <button class="nav-item" data-page="submit"><svg viewBox="0 0 20 20" fill="none">
+                        <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5" />
+                        <path d="M10 7v6M7 10h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>Submit Idea</button>
+                <button class="nav-item" data-page="hackathons"><svg viewBox="0 0 20 20" fill="none">
+                        <path d="M6 3h8v5a4 4 0 01-8 0V3z" stroke="currentColor" stroke-width="1.5" />
+                        <path d="M10 12v4M7 16h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>Hackathons</button>
+                <button class="nav-item" data-page="progress"><svg viewBox="0 0 20 20" fill="none">
+                        <path d="M3 14l4-4 3 3 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>My Progress</button>
+                <button class="nav-item" data-page="profile"><svg viewBox="0 0 20 20" fill="none">
+                        <circle cx="10" cy="7" r="3.5" stroke="currentColor" stroke-width="1.5" />
+                        <path d="M3 18c0-3 3-5.5 7-5.5s7 2.5 7 5.5" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" />
+                    </svg>Profile</button>
+            </div>
+            <button class="nav-item nav-logout" id="btn-logout"><svg viewBox="0 0 20 20" fill="none">
+                    <path d="M7 17H4a1 1 0 01-1-1V4a1 1 0 011-1h3M13 14l4-4-4-4M17 10H8" stroke="currentColor"
+                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>Logout</button>
+        </nav>
+
+        <!-- Mobile header -->
+        <header class="mobile-header" id="mobile-header">
+            <button class="btn-icon" id="btn-menu"><svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                    <path d="M4 7h14M4 11h14M4 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg></button>
+            <span class="mobile-title" id="mobile-title">Dashboard</span>
+            <span class="user-avatar" id="user-avatar">S</span>
+        </header>
+
+        <!-- Content area -->
+        <div class="content-area" id="content-area">
+
+            <!-- ── DASHBOARD ── -->
+            <section id="page-dashboard" class="page">
+                <div class="page-header">
+                    <div>
+                        <h1 class="page-title" id="dash-greeting">Good evening, Student! 🌟</h1>
+                        <p class="page-sub">Here's your innovation journey at a glance.</p>
+                    </div>
+                    <button class="btn btn-primary" id="btn-new-idea"><svg width="18" height="18" viewBox="0 0 18 18"
+                            fill="none">
+                            <path d="M9 3v12M3 9h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>New Idea</button>
+                </div>
+                <div class="stats-bar" id="stats-bar">
+                    <div class="stat-card sc1"><span class="stat-num" id="st-total">0</span><span
+                            class="stat-label">Total Ideas</span></div>
+                    <div class="stat-card sc2"><span class="stat-num" id="st-learning">0</span><span
+                            class="stat-label">Learning</span></div>
+                    <div class="stat-card sc3"><span class="stat-num" id="st-building">0</span><span
+                            class="stat-label">Building</span></div>
+                    <div class="stat-card sc4"><span class="stat-num" id="st-done">0</span><span
+                            class="stat-label">Completed</span></div>
+                </div>
+                <div id="empty-dash" class="empty-box hidden">
+                    <div class="empty-emoji">💡</div>
+                    <h3>No ideas yet!</h3>
+                    <p>Every great project starts with a single idea. Submit yours and we'll guide you.</p>
+                    <button class="btn btn-primary btn-mt" id="btn-empty-new">Submit Your First Idea</button>
+                </div>
+                <div id="idea-grid" class="idea-grid"></div>
+            </section>
+
+            <!-- ── SUBMIT IDEA ── -->
+            <section id="page-submit" class="page hidden">
+                <div class="page-header">
+                    <h1 class="page-title" id="submit-title">Submit New Idea ✍️</h1>
+                    <p class="page-sub">Tell us about your idea and we'll create a personalized roadmap.</p>
+                </div>
+                <div class="form-card">
+                    <form id="idea-form" autocomplete="off">
+                        <input type="hidden" id="idea-id" />
+                        <div class="fg"><label for="idea-title">Idea Title</label><input type="text" id="idea-title"
+                                placeholder="e.g. Smart Campus Navigator" required /></div>
+                        <div class="fg"><label for="idea-problem">Problem Statement</label><textarea id="idea-problem"
+                                rows="3" placeholder="What real-world problem does this solve?" required></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="fg"><label for="idea-domain">Domain</label><select id="idea-domain" required>
+                                    <option value="" disabled selected>Select…</option>
+                                    <option>AI</option>
+                                    <option>IoT</option>
+                                    <option>Web</option>
+                                    <option>RPA</option>
+                                    <option>Mobile</option>
+                                    <option>Social Impact</option>
+                                </select></div>
+                            <div class="fg"><label for="idea-goal">Goal</label><select id="idea-goal" required>
+                                    <option value="" disabled selected>Select…</option>
+                                    <option>Hackathon</option>
+                                    <option>Academic Project</option>
+                                    <option>Startup</option>
+                                    <option>Learning</option>
+                                </select></div>
+                        </div>
+                        <div class="fg"><label for="idea-skill">Skill Level</label><select id="idea-skill" required>
+                                <option value="" disabled selected>Select…</option>
+                                <option>Beginner</option>
+                                <option>Intermediate</option>
+                                <option>Advanced</option>
+                            </select></div>
+                        <button type="submit" class="btn btn-primary btn-full" id="btn-submit"><span
+                                id="btn-submit-text">Submit & Generate Guidance</span></button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- ── HACKATHONS ── -->
+            <section id="page-hackathons" class="page hidden">
+                <div class="page-header">
+                    <h1 class="page-title">Hackathon Explorer 🏆</h1>
+                    <p class="page-sub">Find the perfect hackathon for your idea and start competing.</p>
+                </div>
+                <div id="hackathon-content"></div>
+            </section>
+
+            <!-- ── MY PROGRESS ── -->
+            <section id="page-progress" class="page hidden">
+                <div class="page-header">
+                    <h1 class="page-title">My Progress 📊</h1>
+                    <p class="page-sub">Track your innovation journey across all ideas.</p>
+                </div>
+                <div id="progress-content"></div>
+            </section>
+
+            <!-- ── PROFILE ── -->
+            <section id="page-profile" class="page hidden">
+                <div class="page-header">
+                    <h1 class="page-title">Your Profile 👤</h1>
+                    <p class="page-sub">Manage your account and see your achievements.</p>
+                </div>
+                <div id="profile-content"></div>
+            </section>
+
+            <!-- ── IDEA DETAIL ── -->
+            <section id="page-detail" class="page hidden">
+                <div class="detail-topbar">
+                    <button class="btn btn-ghost" id="detail-back"><svg width="18" height="18" viewBox="0 0 18 18"
+                            fill="none">
+                            <path d="M11 4L6 9l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>Back</button>
+                    <div class="detail-acts">
+                        <button class="btn btn-secondary btn-sm" id="detail-edit">Edit</button>
+                        <button class="btn btn-danger-ghost btn-sm" id="detail-delete">Delete</button>
+                    </div>
+                </div>
+                <div id="detail-hero" class="detail-hero"></div>
+                <div id="journey-track" class="journey-track"></div>
+                <nav class="tabs" id="detail-tabs">
+                    <button class="tab active" data-tab="overview">Overview</button>
+                    <button class="tab" data-tab="techmap">Tech Roadmap</button>
+                    <button class="tab" data-tab="course">Learning & Building</button>
+                    <button class="tab" data-tab="hackathon">Hackathon Match</button>
+                    <button class="tab" data-tab="submission">Project Submission</button>
+                </nav>
+                <div class="tab-panels">
+                    <div id="panel-overview" class="tpanel active"></div>
+                    <div id="panel-techmap" class="tpanel hidden"></div>
+                    <div id="panel-course" class="tpanel hidden"></div>
+                    <div id="panel-hackathon" class="tpanel hidden"></div>
+                    <div id="panel-submission" class="tpanel hidden"></div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Sidebar overlay for mobile -->
+    <div id="sidebar-overlay" class="sidebar-overlay hidden"></div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
